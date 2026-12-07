@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.scummvm\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2018-05-13 09:24i\n"
-"PO-Revision-Date: 2026-08-05 01:16+0000\n"
+"PO-Revision-Date: 2026-12-07 02:33+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-scummvm/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "ScummVM"
@@ -27,7 +27,7 @@ msgstr "ScummVM è una raccolta di ricostruzioni di motori grafici per videogioc
 
 msgctxt "#30001"
 msgid "Video settings"
-msgstr ""
+msgstr "Impostazioni video"
 
 msgctxt "#30002"
 msgid "Configure video settings"
@@ -39,7 +39,7 @@ msgstr "Video > Accelerazione hardware"
 
 msgctxt "#30004"
 msgid "Request video hardware acceleration (OpenGL or OpenGLES2) to the frontend if supported. It is needed to reload the core to apply this setting."
-msgstr "Richiede accelerazione hardware (OpenGL or OpenGLES2) al frontend, se supportata. È necessario ricaricare il core per rendere effettiva questa opzione"
+msgstr "Richiede accelerazione hardware (OpenGL or OpenGLES2) al frontend, se supportata. È necessario ricaricare il core per rendere effettiva questa opzione."
 
 msgctxt "#30005"
 msgid "ScummVM Launcher aspect ratio"
@@ -51,11 +51,11 @@ msgstr "Imposta il rapporto d'aspetto per ScummVM Launcher."
 
 msgctxt "#30007"
 msgid "4:3"
-msgstr ""
+msgstr "4:3"
 
 msgctxt "#30008"
 msgid "16:9"
-msgstr ""
+msgstr "16:9"
 
 msgctxt "#30009"
 msgid "ScummVM Launcher resolution"
@@ -67,19 +67,19 @@ msgstr "Imposta la risoluzione per ScummVM Launcher."
 
 msgctxt "#30011"
 msgid "LD"
-msgstr ""
+msgstr "LD"
 
 msgctxt "#30012"
 msgid "SD"
-msgstr ""
+msgstr "SD"
 
 msgctxt "#30013"
 msgid "HD"
-msgstr ""
+msgstr "HD"
 
 msgctxt "#30014"
 msgid "FHD"
-msgstr ""
+msgstr "FHD"
 
 msgctxt "#30015"
 msgid "Cursor Movement"
@@ -103,11 +103,11 @@ msgstr "solo RetroPad"
 
 msgctxt "#30020"
 msgid "RetroPad + RetroMouse"
-msgstr ""
+msgstr "RetroPad + RetroMouse"
 
 msgctxt "#30021"
 msgid "RetroPad + Pointer"
-msgstr ""
+msgstr "RetroPad + puntatore"
 
 msgctxt "#30022"
 msgid "Gamepad Cursor Speed"
@@ -115,7 +115,7 @@ msgstr "Cursore > Velocità del cursore"
 
 msgctxt "#30023"
 msgid "Sets the mouse cursor speed multiplier when moving the cursor with the RetroPad left analog stick or D-Pad. The default value of '1.0' is optimised for games that have a native resolution of '320x200' or '320x240'. When running 'high definition' games with a resolution of '640x400' or '640x480', a Gamepad Cursor Speed of '2.0' is recommended."
-msgstr "Moltiplicatore della velocità del cursore del mouse quando si usa la leva analogica sinistra o il D-Pad del RetroPad. Il valore di default di '1.0' è ottimizzato per i giochi con risoluzione nativa di '320x200' o '320x240'. Per i giochi ad 'alta definizione' con risoluzione di '640x400' or '640x480', si raccomanda il valore di '2.0'"
+msgstr "Imposta il moltiplicatore di velocità del cursore del mouse quando lo si sposta utilizzando la levetta analogica sinistra o il D-Pad del RetroPad. Il valore predefinito \"1.0\" è ottimizzato per i giochi con una risoluzione nativa di \"320x200\" o \"320x240\". Quando si eseguono giochi in \"alta definizione\" con una risoluzione di \"640x400\" o \"640x480\", si consiglia di impostare la velocità del cursore tramite gamepad su \"2.0\"."
 
 msgctxt "#30024"
 msgid "Gamepad Cursor Acceleration"
@@ -123,11 +123,11 @@ msgstr "Cursore > Accelerazione del cursore"
 
 msgctxt "#30025"
 msgid "The amount of time (In seconds) it takes for the cursor to reach full speed"
-msgstr "Il tempo (in secondi) necessario al cursore del mouse per raggiungere la piena velocità quando si usa la leva analogica sinistra o il D-Pad del RetroPad."
+msgstr "Il tempo (in secondi) necessario affinché il cursore raggiunga la velocità massima"
 
 msgctxt "#30026"
 msgid "0.1"
-msgstr ""
+msgstr "0.1"
 
 msgctxt "#30027"
 msgid "0.2"
@@ -135,35 +135,35 @@ msgstr "RetroPad > Y"
 
 msgctxt "#30028"
 msgid "0.3"
-msgstr ""
+msgstr "0.3"
 
 msgctxt "#30029"
 msgid "0.4"
-msgstr ""
+msgstr "0.4"
 
 msgctxt "#30030"
 msgid "0.5"
-msgstr ""
+msgstr "0.5"
 
 msgctxt "#30031"
 msgid "0.6"
-msgstr ""
+msgstr "0.6"
 
 msgctxt "#30032"
 msgid "0.7"
-msgstr ""
+msgstr "0.7"
 
 msgctxt "#30033"
 msgid "0.8"
-msgstr ""
+msgstr "0.8"
 
 msgctxt "#30034"
 msgid "0.9"
-msgstr ""
+msgstr "0.9"
 
 msgctxt "#30035"
 msgid "1.0"
-msgstr ""
+msgstr "1.0"
 
 msgctxt "#30036"
 msgid "Analog Cursor Response"
@@ -171,7 +171,7 @@ msgstr "Cursore > Risposta analogica del cursore"
 
 msgctxt "#30037"
 msgid "Determines how the speed of the cursor varies when tilting the RetroPad left analog stick. 'Linear': Speed is directly proportional to analog stick displacement. This is standard behaviour with which most users will be familiar. 'Quadratic': Speed increases quadratically with analog stick displacement. This allows for greater precision when making small movements without sacrificing maximum speed at full analog range. This mode may require practice for effective use."
-msgstr "Modalità di risposta della velocità del cursore del mouse allo spostamento della leva analogica sinistra del RetroPad. 'Lineare': La velocità è direttamente proporzionale allo spostamento della leva. Questa è l'impostazione di default adatta alla maggior parte degli utenti. 'Quadratica': La velocità aumenta con il quadrato dello spostamento della leva. Questo permette maggior precisione nei piccoli movimenti senza sacrificare il raggiungimento della velocità massima a spostamento completo. Questa modalità può richiedere pratica per un uso efficace."
+msgstr "Modalità di risposta della velocità del cursore del mouse allo spostamento della leva analogica sinistra del RetroPad. 'Lineare': La velocità è direttamente proporzionale allo spostamento della leva. Questa è l'impostazione di default adatta alla maggior parte degli utenti. 'Quadratico': La velocità aumenta con il quadrato dello spostamento della leva. Questo permette maggior precisione nei piccoli movimenti senza sacrificare il raggiungimento della velocità massima a spostamento completo. Questa modalità può richiedere pratica per un uso efficace."
 
 msgctxt "#30038"
 msgid "Linear"
@@ -179,7 +179,7 @@ msgstr "Lineare"
 
 msgctxt "#30039"
 msgid "Quadratic"
-msgstr "Quadratica"
+msgstr "Quadratico"
 
 msgctxt "#30040"
 msgid "Analog Deadzone"
@@ -191,35 +191,35 @@ msgstr "Zona morta percentuale delle leve analogiche del RetroPad. Può essere u
 
 msgctxt "#30042"
 msgid "0 %"
-msgstr ""
+msgstr "0 %"
 
 msgctxt "#30043"
 msgid "5 %"
-msgstr ""
+msgstr "5 %"
 
 msgctxt "#30044"
 msgid "10 %"
-msgstr ""
+msgstr "10 %"
 
 msgctxt "#30045"
 msgid "15 %"
-msgstr ""
+msgstr "15 %"
 
 msgctxt "#30046"
 msgid "20 %"
-msgstr ""
+msgstr "20 %"
 
 msgctxt "#30047"
 msgid "25 %"
-msgstr ""
+msgstr "25 %"
 
 msgctxt "#30048"
 msgid "30 %"
-msgstr ""
+msgstr "30 %"
 
 msgctxt "#30049"
 msgid "Mouse Speed"
-msgstr "Cursore > Velocità del mouse"
+msgstr "Velocità del mouse"
 
 msgctxt "#30050"
 msgid "Sets the mouse cursor speed multiplier when moving the cursor with the RetroMouse."
@@ -235,11 +235,11 @@ msgstr "Riduzione della velocità del cursore del mouse come percentuale della v
 
 msgctxt "#30053"
 msgid "50 %"
-msgstr ""
+msgstr "50 %"
 
 msgctxt "#30054"
 msgid "Timing"
-msgstr ""
+msgstr "Temporizzazione"
 
 msgctxt "#30055"
 msgid "Configure timing settings"
@@ -255,19 +255,19 @@ msgstr "Imposta il limite superiore della frequenza dei fotogrammi. La riduzione
 
 msgctxt "#30058"
 msgid "60 Hz"
-msgstr ""
+msgstr "60 Hz"
 
 msgctxt "#30059"
 msgid "50 Hz"
-msgstr ""
+msgstr "50 Hz"
 
 msgctxt "#30060"
 msgid "30 Hz"
-msgstr ""
+msgstr "30 Hz"
 
 msgctxt "#30061"
 msgid "25 Hz"
-msgstr ""
+msgstr "25 Hz"
 
 msgctxt "#30062"
 msgid "Sample rate"
@@ -287,15 +287,15 @@ msgstr "Configura la mappatura del RetroPad"
 
 msgctxt "#30066"
 msgid "Up"
-msgstr "RetroPad > Su"
+msgstr "Su"
 
 msgctxt "#30067"
 msgid "---"
-msgstr ""
+msgstr "---"
 
 msgctxt "#30068"
 msgid "Toggle Virtual Keyboard"
-msgstr "Attiva/disattiva Tastiera Virtuale"
+msgstr "Attiva/disattiva tastiera virtuale"
 
 msgctxt "#30069"
 msgid "Mouse Cursor Left"
@@ -315,11 +315,11 @@ msgstr "Cursore Mouse Destra"
 
 msgctxt "#30073"
 msgid "Mouse Left Button"
-msgstr "Tasto Mouse Sinistra"
+msgstr "Tasto mouse sinistra"
 
 msgctxt "#30074"
 msgid "Mouse Right Button"
-msgstr "Tasto Mouse Destra"
+msgstr "Tasto mouse destra"
 
 msgctxt "#30075"
 msgid "Mouse Cursor Fine Control"
@@ -327,7 +327,7 @@ msgstr "Controllo Fine Cursore Mouse"
 
 msgctxt "#30076"
 msgid "ScummVM GUI"
-msgstr ""
+msgstr "Interfaccia di ScummVM"
 
 msgctxt "#30077"
 msgid "Keyboard Shift (Modifier)"
@@ -691,19 +691,19 @@ msgstr "Tastiera Numpad ="
 
 msgctxt "#30167"
 msgid "Keyboard Up"
-msgstr "Tastiera Su"
+msgstr "Tastiera su"
 
 msgctxt "#30168"
 msgid "Keyboard Down"
-msgstr "Tastiera Giù"
+msgstr "Tastiera giù"
 
 msgctxt "#30169"
 msgid "Keyboard Left"
-msgstr "Tastiera Sinistra"
+msgstr "Tastiera sinistra"
 
 msgctxt "#30170"
 msgid "Keyboard Right"
-msgstr "Tastiera Destra"
+msgstr "Tastiera destra"
 
 msgctxt "#30171"
 msgid "Keyboard Insert"
@@ -779,115 +779,115 @@ msgstr "Tastiera F12"
 
 msgctxt "#30189"
 msgid "Keyboard Left Shift"
-msgstr "Tastiera Shift Sinistra"
+msgstr "Tastiera Shift sinistra"
 
 msgctxt "#30190"
 msgid "Keyboard Right Shift"
-msgstr "Tastiera Shift Destra"
+msgstr "Tastiera Shift destra"
 
 msgctxt "#30191"
 msgid "Keyboard Left Control"
-msgstr "Tastiera Control Sinistra"
+msgstr "Tastiera Control sinistra"
 
 msgctxt "#30192"
 msgid "Keyboard Right Control"
-msgstr "Tastiera Control Destra"
+msgstr "Tastiera Control destra"
 
 msgctxt "#30193"
 msgid "Keyboard Left Alt"
-msgstr "Tastiera Alt Sinistra"
+msgstr "Tastiera Alt sinistra"
 
 msgctxt "#30194"
 msgid "Down"
-msgstr "RetroPad > Giù"
+msgstr "Giù"
 
 msgctxt "#30195"
 msgid "Left"
-msgstr "RetroPad > Sinistra"
+msgstr "Sinistra"
 
 msgctxt "#30196"
 msgid "Right"
-msgstr "RetroPad > Destra"
+msgstr "Destra"
 
 msgctxt "#30197"
 msgid "A"
-msgstr "RetroPad > A"
+msgstr "A"
 
 msgctxt "#30198"
 msgid "B"
-msgstr "RetroPad > B"
+msgstr "B"
 
 msgctxt "#30199"
 msgid "X"
-msgstr "RetroPad > X"
+msgstr "X"
 
 msgctxt "#30200"
 msgid "Y"
-msgstr "RetroPad > Y"
+msgstr "Y"
 
 msgctxt "#30201"
 msgid "Select"
-msgstr "RetroPad > Select"
+msgstr "Seleziona"
 
 msgctxt "#30202"
 msgid "Start"
-msgstr "RetroPad > Start"
+msgstr "Start"
 
 msgctxt "#30203"
 msgid "L"
-msgstr "RetroPad > L"
+msgstr "L"
 
 msgctxt "#30204"
 msgid "R"
-msgstr "RetroPad > R"
+msgstr "R"
 
 msgctxt "#30205"
 msgid "L2"
-msgstr "RetroPad > L2"
+msgstr "L2"
 
 msgctxt "#30206"
 msgid "R2"
-msgstr "RetroPad > R2"
+msgstr "R2"
 
 msgctxt "#30207"
 msgid "L3"
-msgstr "RetroPad > L3"
+msgstr "L3"
 
 msgctxt "#30208"
 msgid "R3"
-msgstr "RetroPad > R3"
+msgstr "R3"
 
 msgctxt "#30209"
 msgid "Left Analog > Up"
-msgstr "RetroPad > Leva Analogica Sinistra > Su"
+msgstr "Analogico sinistro > Su"
 
 msgctxt "#30210"
 msgid "Left Analog > Down"
-msgstr "RetroPad > Leva Analogica Sinistra > Giù"
+msgstr "Analogico sinistro > Giù"
 
 msgctxt "#30211"
 msgid "Left Analog > Left"
-msgstr "RetroPad > Leva Analogica Sinistra > Sinistra"
+msgstr "Analogico sinistro > Sinistra"
 
 msgctxt "#30212"
 msgid "Left Analog > Right"
-msgstr "RetroPad > Leva Analogica Sinistra > Destra"
+msgstr "Analogico sinistro > Destra"
 
 msgctxt "#30213"
 msgid "Right Analog > Up"
-msgstr "RetroPad > Leva Analogica Destra > Su"
+msgstr "Analogico destro > Su"
 
 msgctxt "#30214"
 msgid "Right Analog > Down"
-msgstr "RetroPad > Leva Analogica Destra > Giù"
+msgstr "Analogico destro > Giù"
 
 msgctxt "#30215"
 msgid "Right Analog > Left"
-msgstr "RetroPad > Leva Analogica Destra > Sinistra"
+msgstr "Analogico destro > Sinistra"
 
 msgctxt "#30216"
 msgid "Right Analog > Right"
-msgstr "RetroPad > Leva Analogica Destra > Destra"
+msgstr "Analogico destro > Destra"
 
 msgctxt "#30217"
 msgid "System"
