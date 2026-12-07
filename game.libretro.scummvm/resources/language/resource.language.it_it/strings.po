@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.scummvm\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2018-05-13 09:24i\n"
-"PO-Revision-Date: 2026-12-07 02:33+0000\n"
+"PO-Revision-Date: 2026-12-07 11:07+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-scummvm/it_it/>\n"
 "Language: it_it\n"
@@ -23,7 +23,7 @@ msgstr "ScummVM"
 
 msgctxt "Addon Description"
 msgid "ScummVM is a collection of game engine recreations. ScummVM emulates several systems, including the SCUMM system for LucasArts adventure games."
-msgstr "ScummVM è una raccolta di ricostruzioni di motori grafici per videogiochi. ScummVM emula diversi sistemi, tra cui il sistema SCUMM per i giochi d'avventura di LucasArts."
+msgstr "ScummVM è una raccolta di ricostruzioni di motori di gioco. ScummVM emula diversi sistemi, tra cui il sistema SCUMM per le avventure grafiche di LucasArts."
 
 msgctxt "#30001"
 msgid "Video settings"
@@ -35,19 +35,19 @@ msgstr "Configura le impostazioni video"
 
 msgctxt "#30003"
 msgid "Hardware acceleration"
-msgstr "Video > Accelerazione hardware"
+msgstr "Accelerazione hardware"
 
 msgctxt "#30004"
 msgid "Request video hardware acceleration (OpenGL or OpenGLES2) to the frontend if supported. It is needed to reload the core to apply this setting."
-msgstr "Richiede accelerazione hardware (OpenGL or OpenGLES2) al frontend, se supportata. È necessario ricaricare il core per rendere effettiva questa opzione."
+msgstr "Richiede al frontend l'accelerazione hardware del video (OpenGL o OpenGLES2), se supportata. È necessario ricaricare il core per applicare questa impostazione."
 
 msgctxt "#30005"
 msgid "ScummVM Launcher aspect ratio"
-msgstr "Video > Rapporto aspetto GUI"
+msgstr "Proporzioni del launcher di ScummVM"
 
 msgctxt "#30006"
 msgid "Set ScummVM Launcher aspect ratio."
-msgstr "Imposta il rapporto d'aspetto per ScummVM Launcher."
+msgstr "Imposta le proporzioni del launcher di ScummVM."
 
 msgctxt "#30007"
 msgid "4:3"
@@ -59,11 +59,11 @@ msgstr "16:9"
 
 msgctxt "#30009"
 msgid "ScummVM Launcher resolution"
-msgstr "Video > Risoluzione GUI"
+msgstr "Risoluzione del launcher di ScummVM"
 
 msgctxt "#30010"
 msgid "Set ScummVM Launcher resolution."
-msgstr "Imposta la risoluzione per ScummVM Launcher."
+msgstr "Imposta la risoluzione del launcher di ScummVM."
 
 msgctxt "#30011"
 msgid "LD"
@@ -83,23 +83,23 @@ msgstr "FHD"
 
 msgctxt "#30015"
 msgid "Cursor Movement"
-msgstr "Cursore"
+msgstr "Movimento del cursore"
 
 msgctxt "#30016"
 msgid "Configure cursor movement settings"
-msgstr "Impostazioni relative al movimento del cursore"
+msgstr "Configura le impostazioni del movimento del cursore"
 
 msgctxt "#30017"
 msgid "Pointer Device"
-msgstr "Cursore > Dispositivo di Puntamento"
+msgstr "Dispositivo di puntamento"
 
 msgctxt "#30018"
 msgid "Select which device controls the cursor."
-msgstr "Selezione del dispositivo che controlla il cursore."
+msgstr "Seleziona il dispositivo che controlla il cursore."
 
 msgctxt "#30019"
 msgid "RetroPad only"
-msgstr "solo RetroPad"
+msgstr "Solo RetroPad"
 
 msgctxt "#30020"
 msgid "RetroPad + RetroMouse"
@@ -111,15 +111,15 @@ msgstr "RetroPad + puntatore"
 
 msgctxt "#30022"
 msgid "Gamepad Cursor Speed"
-msgstr "Cursore > Velocità del cursore"
+msgstr "Velocità del cursore con gamepad"
 
 msgctxt "#30023"
 msgid "Sets the mouse cursor speed multiplier when moving the cursor with the RetroPad left analog stick or D-Pad. The default value of '1.0' is optimised for games that have a native resolution of '320x200' or '320x240'. When running 'high definition' games with a resolution of '640x400' or '640x480', a Gamepad Cursor Speed of '2.0' is recommended."
-msgstr "Imposta il moltiplicatore di velocità del cursore del mouse quando lo si sposta utilizzando la levetta analogica sinistra o il D-Pad del RetroPad. Il valore predefinito \"1.0\" è ottimizzato per i giochi con una risoluzione nativa di \"320x200\" o \"320x240\". Quando si eseguono giochi in \"alta definizione\" con una risoluzione di \"640x400\" o \"640x480\", si consiglia di impostare la velocità del cursore tramite gamepad su \"2.0\"."
+msgstr "Imposta il moltiplicatore della velocità del cursore del mouse quando lo si sposta con la levetta analogica sinistra o con il D-Pad del RetroPad. Il valore predefinito '1.0' è ottimizzato per i giochi con risoluzione nativa '320x200' o '320x240'. Per i giochi in 'alta definizione' con risoluzione '640x400' o '640x480' si consiglia di impostare la velocità del cursore con gamepad su '2.0'."
 
 msgctxt "#30024"
 msgid "Gamepad Cursor Acceleration"
-msgstr "Cursore > Accelerazione del cursore"
+msgstr "Accelerazione del cursore con gamepad"
 
 msgctxt "#30025"
 msgid "The amount of time (In seconds) it takes for the cursor to reach full speed"
@@ -131,7 +131,7 @@ msgstr "0.1"
 
 msgctxt "#30027"
 msgid "0.2"
-msgstr "RetroPad > Y"
+msgstr "0.2"
 
 msgctxt "#30028"
 msgid "0.3"
@@ -167,11 +167,11 @@ msgstr "1.0"
 
 msgctxt "#30036"
 msgid "Analog Cursor Response"
-msgstr "Cursore > Risposta analogica del cursore"
+msgstr "Risposta analogica del cursore"
 
 msgctxt "#30037"
 msgid "Determines how the speed of the cursor varies when tilting the RetroPad left analog stick. 'Linear': Speed is directly proportional to analog stick displacement. This is standard behaviour with which most users will be familiar. 'Quadratic': Speed increases quadratically with analog stick displacement. This allows for greater precision when making small movements without sacrificing maximum speed at full analog range. This mode may require practice for effective use."
-msgstr "Modalità di risposta della velocità del cursore del mouse allo spostamento della leva analogica sinistra del RetroPad. 'Lineare': La velocità è direttamente proporzionale allo spostamento della leva. Questa è l'impostazione di default adatta alla maggior parte degli utenti. 'Quadratico': La velocità aumenta con il quadrato dello spostamento della leva. Questo permette maggior precisione nei piccoli movimenti senza sacrificare il raggiungimento della velocità massima a spostamento completo. Questa modalità può richiedere pratica per un uso efficace."
+msgstr "Determina come varia la velocità del cursore inclinando la levetta analogica sinistra del RetroPad. 'Lineare': la velocità è direttamente proporzionale allo spostamento della levetta. È il comportamento standard, che la maggior parte degli utenti conosce. 'Quadratico': la velocità aumenta in modo quadratico con lo spostamento della levetta. Permette maggiore precisione nei piccoli movimenti senza sacrificare la velocità massima a escursione completa. Questa modalità può richiedere pratica per essere usata in modo efficace."
 
 msgctxt "#30038"
 msgid "Linear"
@@ -183,11 +183,11 @@ msgstr "Quadratico"
 
 msgctxt "#30040"
 msgid "Analog Deadzone"
-msgstr "Cursore > Zona morta analogica"
+msgstr "Zona morta analogica"
 
 msgctxt "#30041"
 msgid "Sets the deadzone in percentage of the RetroPad analog sticks. Used to eliminate cursor drift/unwanted input."
-msgstr "Zona morta percentuale delle leve analogiche del RetroPad. Può essere usata per eliminare scorrimenti indesiderati del cursore."
+msgstr "Imposta la zona morta, in percentuale, delle levette analogiche del RetroPad. Serve a eliminare la deriva del cursore e gli input indesiderati."
 
 msgctxt "#30042"
 msgid "0 %"
@@ -223,15 +223,15 @@ msgstr "Velocità del mouse"
 
 msgctxt "#30050"
 msgid "Sets the mouse cursor speed multiplier when moving the cursor with the RetroMouse."
-msgstr "Moltiplicatore della velocità del cursore del mouse quando si usa RetroMouse."
+msgstr "Imposta il moltiplicatore della velocità del cursore del mouse quando si sposta il cursore con RetroMouse."
 
 msgctxt "#30051"
 msgid "Mouse Fine Control Speed Reduction"
-msgstr "Cursore > Riduzione velocità con controllo fine del mouse"
+msgstr "Riduzione della velocità con controllo fine del mouse"
 
 msgctxt "#30052"
 msgid "Sets the mouse cursor speed reduction as percentage of normal speed when fine control is activated."
-msgstr "Riduzione della velocità del cursore del mouse come percentuale della velocità normale quando il controllo fine è attivato."
+msgstr "Imposta la riduzione della velocità del cursore del mouse, in percentuale della velocità normale, quando il controllo fine è attivo."
 
 msgctxt "#30053"
 msgid "50 %"
@@ -243,15 +243,15 @@ msgstr "Temporizzazione"
 
 msgctxt "#30055"
 msgid "Configure timing settings"
-msgstr "Impostazioni relative al timing"
+msgstr "Configura le impostazioni di temporizzazione"
 
 msgctxt "#30056"
 msgid "Frame rate cap"
-msgstr "Timing > Tetto frequenza dei fotogrammi"
+msgstr "Limite della frequenza dei fotogrammi"
 
 msgctxt "#30057"
 msgid "Set core frame rate upper limit. Reducing the limit will improve the performance on lower end devices. Changing this setting will reset the core."
-msgstr "Imposta il limite superiore della frequenza dei fotogrammi. La riduzione del limite migliora le prestazioni sui dispositivi di fascia bassa. Il cambio di questa impostazione causerà il reset del core."
+msgstr "Imposta il limite superiore della frequenza dei fotogrammi del core. La riduzione del limite migliora le prestazioni sui dispositivi di fascia bassa. La modifica di questa impostazione reimposta il core."
 
 msgctxt "#30058"
 msgid "60 Hz"
@@ -271,11 +271,11 @@ msgstr "25 Hz"
 
 msgctxt "#30062"
 msgid "Sample rate"
-msgstr "Timing > Frequenza di campionamento"
+msgstr "Frequenza di campionamento"
 
 msgctxt "#30063"
 msgid "Set core sample rate. Reducing the rate will slightly improve the performance on lower end devices. Changing this setting will reset the core."
-msgstr "Imposta la frequenza di campionamento. La riduzione della frequenza migliora leggermente le prestazioni sui dispositivi di fascia bassa. Il cambio di questa impostazione causerà il reset del core."
+msgstr "Imposta la frequenza di campionamento del core. La riduzione della frequenza migliora leggermente le prestazioni sui dispositivi di fascia bassa. La modifica di questa impostazione reimposta il core."
 
 msgctxt "#30064"
 msgid "RetroPad mapping"
@@ -299,31 +299,31 @@ msgstr "Attiva/disattiva tastiera virtuale"
 
 msgctxt "#30069"
 msgid "Mouse Cursor Left"
-msgstr "Cursore Mouse Sinistra"
+msgstr "Cursore del mouse a sinistra"
 
 msgctxt "#30070"
 msgid "Mouse Cursor Up"
-msgstr "Cursore Mouse Su"
+msgstr "Cursore del mouse su"
 
 msgctxt "#30071"
 msgid "Mouse Cursor Down"
-msgstr "Cursore Mouse Giù"
+msgstr "Cursore del mouse giù"
 
 msgctxt "#30072"
 msgid "Mouse Cursor Right"
-msgstr "Cursore Mouse Destra"
+msgstr "Cursore del mouse a destra"
 
 msgctxt "#30073"
 msgid "Mouse Left Button"
-msgstr "Tasto mouse sinistra"
+msgstr "Tasto sinistro del mouse"
 
 msgctxt "#30074"
 msgid "Mouse Right Button"
-msgstr "Tasto mouse destra"
+msgstr "Tasto destro del mouse"
 
 msgctxt "#30075"
 msgid "Mouse Cursor Fine Control"
-msgstr "Controllo Fine Cursore Mouse"
+msgstr "Controllo fine del cursore del mouse"
 
 msgctxt "#30076"
 msgid "ScummVM GUI"
@@ -331,15 +331,15 @@ msgstr "Interfaccia di ScummVM"
 
 msgctxt "#30077"
 msgid "Keyboard Shift (Modifier)"
-msgstr "Tastiera Shift (Modificatore)"
+msgstr "Tastiera Shift (modificatore)"
 
 msgctxt "#30078"
 msgid "Keyboard Control (Modifier)"
-msgstr "Tastiera Control (Modificatore)"
+msgstr "Tastiera Control (modificatore)"
 
 msgctxt "#30079"
 msgid "Keyboard Alt (Modifier)"
-msgstr "Tastiera Alt (Modificatore)"
+msgstr "Tastiera Alt (modificatore)"
 
 msgctxt "#30080"
 msgid "Keyboard Backspace"
@@ -899,11 +899,11 @@ msgstr "Configura le impostazioni di sistema"
 
 msgctxt "#30219"
 msgid "Browsing mode"
-msgstr "Sistema > Modalità di navigazione"
+msgstr "Modalità di navigazione"
 
 msgctxt "#30220"
 msgid "Select how the ScummVM file browser lists locations. 'Authorized storage' shows the folders authorized through the frontend (e.g. Android SAF trees). 'Local filesystem' browses the standard local paths."
-msgstr "Seleziona come il file browser di ScummVM elenca le posizioni. 'Archiviazione autorizzata' mostra le cartelle autorizzate tramite il frontend (es. tree SAF di Android). 'File system locale' naviga i percorsi locali standard."
+msgstr "Seleziona come il browser dei file di ScummVM elenca le posizioni. 'Archiviazione autorizzata' mostra le cartelle autorizzate tramite il frontend (es. alberi SAF di Android). 'File system locale' esplora i percorsi locali standard."
 
 msgctxt "#30221"
 msgid "Local filesystem"
